@@ -39,8 +39,14 @@ FDA "Novel Drug Approvals for {year}" 목록을 연도별(2021~2026)로 수집�
 
 
 ## 다음 세션 시 참고
+
+### 남은 할 일
+- [ ] 2027년 1월: FDA 2026 목록(현재 12/21 기준)에 12월 말 추가 승인이 있는지 재확인
+- [ ] 리뷰(TOC) 미게시 8건 재확인: Lembaz, Infilbray, Welgemda, Ekitna, Velexbru, Khondaya, Glemway, Lohypto
+- [ ] Lohypto 라벨로 가속승인 여부 최종 확인
+- [ ] 2027년 목록용 새 스크립트 작성
+
+### 작업 방법
 - 2026년 갱신: `update_2026_list.py`의 `ROWS`/`NOTES`/기준일 → `build_2026_analysis.py`의 분류표·insight → 두 스크립트 실행 → `index.html` 건수·기준일 → 커밋·푸시
 - 가속승인 확인처: FDA "CDER Drug and Biologic Accelerated Approvals Based on a Surrogate Endpoint" PDF(fda.gov/media/196973, 분기별 갱신), FDA "Ongoing Cancer Accelerated Approvals" 페이지, DailyMed 라벨의 "accelerated approval" 문구
-- 리뷰(TOC) 미게시 8건(Lembaz, Infilbray, Welgemda, Ekitna, Velexbru, Khondaya, Glemway, Lohypto) 재확인, Lohypto 라벨로 가속승인 여부 최종 확인
-- FDA 2026 목록이 12/21 기준이므로 12월 말 추가 승인 여부를 1월에 재확인. 2027년은 새 스크립트 필요
 - 수정은 HTML이 아니라 스크립트에 할 것 (스크립트 실행 결과 = 공개본)
