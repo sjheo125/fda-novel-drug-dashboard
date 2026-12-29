@@ -17,7 +17,6 @@
 
 ## 프로젝트 진행 현황 (작업 기록)
 
-**항상 이 파일을 먼저 읽고 이어서 작업할 것.**
 
 ## 목표
 FDA "Novel Drug Approvals for {year}" 목록을 연도별(2021~2026)로 수집해, 각 약물의 Drugs@FDA 신청번호(NDA/BLA)·리뷰문서 링크까지 채운 데이터셋(xlsx)과 HTML 대시보드, 치료영역(TA)·회사유형(Big Pharma/Biotech) 분석 리포트를 유지한다.
