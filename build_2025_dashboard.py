@@ -128,7 +128,7 @@ drugs = [
 
     (28, "Keytruda Qlex", "pembrolizumab + berahyaluronidase alfa-pmph", "2025-09-19",
      "Adults and pediatric patients ≥12 years: solid tumor indications approved for IV pembrolizumab (subcutaneous formulation)",
-     "Oncology", "Merck", "Big Pharma", "BLA 761467", "761467", "Original", 2025, ""),
+     "Oncology", "Merck", "Big Pharma", "BLA 761467", "761467", "Original", 2025, "Accelerated Approval"),
 
     (29, "Forzinity", "elamipretide", "2025-09-19",
      "Adults and pediatric patients with Barth syndrome weighing ≥30 kg to improve muscle strength",
@@ -207,9 +207,16 @@ drugs = [
 today = "2026-07-01"
 
 rows_html = ""
+# Drugs@FDA에 등록된 리뷰 주소가 기본 규칙과 다른 품목
+B_TOC = "https://www.accessdata.fda.gov/drugsatfda_docs/nda/"
+FIXED_TOC = {
+    "Gomekli": "2025/219379Orig1s000,219389Orig1s000",
+    "Keytruda Qlex": "2025/761467Orig1,Orig2s000",
+}
+
 for (no, name, ing, date, use, ta, company, co_type, appno_disp, appno_num, submission, toc_year, note) in drugs:
     daf_url = daf_link(appno_num)
-    toc_url = toc_link(appno_num, toc_year)
+    toc_url = B_TOC + FIXED_TOC[name] + "TOC.html" if name in FIXED_TOC else toc_link(appno_num, toc_year)
 
     # Note badge
     note_parts = []

@@ -26,7 +26,7 @@ drugs = [
      "Neurology", "Eisai / Biogen", "Big Pharma", "BLA 761269", "761269", "Original", 2023,
      "Accelerated Approval – First disease-modifying therapy for Alzheimer's disease (Full Approval Jul 2023)"),
 
-    (2,  "Brenzavvy", "bexagliflozin",                "2023-01-23",
+    (2,  "Brenzavvy", "bexagliflozin",                "2023-01-20",
      "Adjunct to diet and exercise to improve glycemic control in adults with type 2 diabetes mellitus",
      "Endocrinology", "TheracosBio", "Biotech", "NDA 214373", "214373", "Original", 2023, ""),
 
@@ -291,6 +291,8 @@ for (no, name, ing, date, use, ta, company, co_type, appno_disp, appno_num, subm
         note_parts.append("Accelerated Approval")
     if submission == "Resubmission":
         note_parts.append("Resubmission")
+    if name == "Xdemvy":
+        note_parts.append("승인일: FDA 목록 7/25, Drugs@FDA 7/24")
     note_cell = " / ".join(note_parts)
 
     co_badge_class = "badge-bigpharma" if co_type == "Big Pharma" else "badge-biotech"

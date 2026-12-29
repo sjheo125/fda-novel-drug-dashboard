@@ -72,7 +72,7 @@ for name, cnt in sorted(oncology_cancers, key=lambda x: x[1], reverse=True):
 
 # Company lists
 companies_big = [
-    ("Pfizer", 4),               # Zavzpret, Litfulo, Ngenla, Elrexfio, Velsipity → 5 actually (+ Velsipity)
+    ("Pfizer", 6),               # Zavzpret, Paxlovid, Litfulo, Ngenla, Elrexfio, Velsipity
     ("Biogen", 3),               # Leqembi, Qalsody, Zurzuvae
     ("Eli Lilly", 2),            # Jaypirca, Omvoh
     ("GSK", 2),                  # Jesduvroq, Ojjaara
@@ -107,7 +107,6 @@ companies_bio = [
     ("Lexicon Pharmaceuticals", 1), # Inpefa
     ("Tarsus Pharmaceuticals", 1), # Xdemvy
     ("Iveric Bio (Astellas)", 1),# Izervay
-    ("Sage Therapeutics", 1),    # Zurzuvae co-dev
     ("BioLineRx", 1),            # Aphexda
     ("Fabre-Kramer", 1),         # Exxua
     ("Amicus Therapeutics", 1),  # Pombiliti

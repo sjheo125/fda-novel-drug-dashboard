@@ -11,7 +11,7 @@ ta_data = {
     "Immunology": 3,
     "Dermatology / Immunology": 1,
     "Infectious Disease": 3,
-    "Cardiovascular": 2,
+    "Cardiovascular": 3,
     "Cardiovascular / Metabolic": 1,
     "Pulmonology": 3,
     "Nephrology": 2,
@@ -33,7 +33,7 @@ ta_consolidated = {
     "Hematology": 3,      # Hematology + Hematology/Rare Disease
     "Immunology": 4,      # Immunology + Dermatology/Immunology
     "Infectious Disease": 3,
-    "Cardiovascular / Metabolic": 3,
+    "Cardiovascular / Metabolic": 4,
     "Pulmonology": 3,
     "Rare Disease": 3,    # Rare Disease/Metabolic + Rare Disease/Neurology + Rare Disease/Cardiology
     "Nephrology": 2,
@@ -360,12 +360,12 @@ a:hover {{ text-decoration: underline; }}
         <tr><td>Hematology</td><td>2</td><td>1</td><td>3</td></tr>
         <tr><td>Immunology (HAE/CSU/MG 포함)</td><td>2</td><td>2</td><td>4</td></tr>
         <tr><td>Infectious Disease</td><td>2</td><td>1</td><td>3</td></tr>
-        <tr><td>Cardiovascular / Metabolic</td><td>1</td><td>2</td><td>3</td></tr>
+        <tr><td>Cardiovascular / Metabolic</td><td>0</td><td>4</td><td>4</td></tr>
         <tr><td>Pulmonology</td><td>2</td><td>1</td><td>3</td></tr>
         <tr><td>Rare Disease</td><td>1</td><td>2</td><td>3</td></tr>
         <tr><td>Nephrology</td><td>2</td><td>0</td><td>2</td></tr>
         <tr><td>Ophthalmology</td><td>1</td><td>1</td><td>2</td></tr>
-        <tr><td>기타 (Women's/Neuro/Endo/Pain/Derm)</td><td>1</td><td>6</td><td>7</td></tr>
+        <tr><td>기타 (Women's/Neuro/Endo/Pain/Derm)</td><td>2</td><td>4</td><td>6</td></tr>
         <tr style="font-weight:700;background:#f4f7fd;"><td>합계</td><td>21</td><td>25</td><td>46</td></tr>
       </tbody>
     </table>
@@ -380,8 +380,8 @@ a:hover {{ text-decoration: underline; }}
         2025년도 2026년과 마찬가지로 항암제가 압도적. 특히 NSCLC 6개 (Emrelis, Ibtrozi, Zegfrovy, Hernexeos, Hyrnuo, Keytruda Qlex) — 바이오마커 기반 정밀의학의 심화 반영.
       </div>
       <div class="insight-card">
-        <strong>② Accelerated Approval 22% (10/46)</strong>
-        10개 신약이 가속승인. 주로 희귀암·희귀질환 대상. Vanrafia(신장), Forzinity(Barth증후군), Lynozyfic(다발성골수종) 등 unmet need 높은 영역에 집중.
+        <strong>② Accelerated Approval 24% (11/46)</strong>
+        11개 신약이 가속승인. 주로 희귀암·희귀질환 대상. Vanrafia(신장), Forzinity(Barth증후군), Lynozyfic(다발성골수종) 등 unmet need 높은 영역에 집중.
       </div>
       <div class="insight-card">
         <strong>③ Biotech 우세 (25 vs 21)</strong>

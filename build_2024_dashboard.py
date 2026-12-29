@@ -26,9 +26,9 @@ def toc_link(appno_num, year=2024):
 # note: "" | "Accelerated Approval" | "Accelerated Approval / Resubmission" | "Resubmission" | "CBER Product"
 
 drugs = [
-    (1, 'Zelsuvmi', 'berdazimer gel', '2024-01-19',
+    (1, 'Zelsuvmi', 'berdazimer gel', '2024-01-05',
      'Molluscum contagiosum in patients ≥1 year',
-     'Dermatology', 'Botanix Pharma', 'Biotech', 'NDA 217424', '217424', 'Original', 2024, ''),
+     'Dermatology', 'LNHC (Ligand)', 'Biotech', 'NDA 217424', '217424', 'Original', 2024, ''),
 
     (2, 'Amtagvi', 'lifileucel', '2024-02-16',
      'Unresectable or metastatic melanoma previously treated with a PD-1/PD-L1 blocking antibody and, if BRAF V600-mutant, a BRAF inhibitor',
@@ -52,7 +52,7 @@ drugs = [
 
     (7, 'Tryvio', 'aprocitentan', '2024-03-19',
      'Adults with hypertension not adequately controlled on other antihypertensives (combination or add-on)',
-     'Cardiovascular', 'Janssen (J&J)', 'Big Pharma', 'NDA 217686', '217686', 'Original', 2024, ''),
+     'Cardiovascular', 'Idorsia Pharmaceuticals', 'Biotech', 'NDA 217686', '217686', 'Original', 2024, ''),
 
     (8, 'Duvyzat', 'givinostat', '2024-03-21',
      'Duchenne muscular dystrophy in patients ≥6 years',
@@ -66,7 +66,7 @@ drugs = [
      'Anemia due to chronic kidney disease in adults on dialysis',
      'Nephrology', 'Akebia Therapeutics', 'Biotech', 'NDA 215192', '215192', 'Resubmission', 2024, 'Resubmission'),
 
-    (11, 'Voydeya', 'danicopan', '2024-04-02',
+    (11, 'Voydeya', 'danicopan', '2024-03-29',
      'Extravascular hemolysis as add-on to ravulizumab or eculizumab in adults with PNH',
      'Hematology', 'Alexion / AstraZeneca', 'Big Pharma', 'NDA 218037', '218037', 'Original', 2024, ''),
 
@@ -80,7 +80,7 @@ drugs = [
 
     (14, 'Anktiva', 'nogapendekin alfa inbakicept-pmln', '2024-04-22',
      'BCG-unresponsive non-muscle invasive bladder cancer with CIS with or without papillary tumors (with BCG)',
-     'Oncology', 'ImmunGene', 'Biotech', 'BLA 761336', '761336', 'Original', 2024, ''),
+     'Oncology', 'ImmunityBio', 'Biotech', 'BLA 761336', '761336', 'Original', 2024, ''),
 
     (15, 'Ojemda', 'tovorafenib', '2024-04-23',
      'Relapsed or refractory pediatric low-grade glioma harboring a BRAF fusion or rearrangement, or BRAF V600 mutation (≥6 months)',
@@ -106,7 +106,7 @@ drugs = [
      'Paroxysmal nocturnal hemoglobinuria in adults and pediatric patients ≥13 years weighing ≥40 kg',
      'Hematology', 'Genentech / Roche', 'Big Pharma', 'BLA 761388', '761388', 'Original', 2024, ''),
 
-    (21, 'Xolremdi', 'mavorixafor', '2024-06-20',
+    (21, 'Xolremdi', 'mavorixafor', '2024-04-26',
      'WHIM syndrome in adults and pediatric patients ≥12 years',
      'Rare Disease', 'X4 Pharmaceuticals', 'Biotech', 'NDA 218709', '218709', 'Original', 2024, ''),
 
@@ -140,7 +140,7 @@ drugs = [
 
     (29, 'Niktimvo', 'axatilimab-csfr', '2024-08-14',
      'Chronic graft-versus-host disease after failure of ≥2 prior lines of systemic therapy (adults and pediatric patients ≥40 kg)',
-     'Oncology / Immunology', 'Syndax Pharmaceuticals', 'Biotech', 'BLA 761411', '761411', 'Original', 2024, ''),
+     'Oncology / Immunology', 'Incyte / Syndax', 'Biotech', 'BLA 761411', '761411', 'Original', 2024, ''),
 
     (30, 'Lazcluze', 'lazertinib', '2024-08-19',
      'EGFR exon 19 deletions or exon 21 L858R-mutated locally advanced or metastatic NSCLC (first-line, with amivantamab-vmjw)',
@@ -166,7 +166,7 @@ drugs = [
      'PET myocardial perfusion imaging (MPI) under rest or stress in adults with known or suspected coronary artery disease',
      'Cardiovascular', 'GE HealthCare', 'Big Pharma', 'NDA 215168', '215168', 'Original', 2024, ''),
 
-    (36, 'Itovebi', 'inavolisib', '2024-10-09',
+    (36, 'Itovebi', 'inavolisib', '2024-10-10',
      'PIK3CA-mutated HR-positive, HER2-negative locally advanced or metastatic breast cancer with disease progression on/after endocrine therapy (with palbociclib + fulvestrant)',
      'Oncology', 'Genentech / Roche', 'Big Pharma', 'NDA 219249', '219249', 'Original', 2024, ''),
 
@@ -178,11 +178,11 @@ drugs = [
      'CLDN18.2-positive, HER2-negative locally advanced unresectable or metastatic gastric or GEJ adenocarcinoma (first-line, with fluoropyrimidine- and platinum-based chemotherapy)',
      'Oncology', 'Astellas', 'Big Pharma', 'BLA 761365', '761365', 'Resubmission', 2024, 'Resubmission'),
 
-    (39, 'Orlynvah', 'sulopenem etzadroxil + probenecid', '2024-10-24',
+    (39, 'Orlynvah', 'sulopenem etzadroxil + probenecid', '2024-10-25',
      'Uncomplicated urinary tract infections caused by susceptible microorganisms in adult women',
      'Infectious Disease', 'Iterum Therapeutics', 'Biotech', 'NDA 213972', '213972', 'Original', 2024, ''),
 
-    (40, 'Ziihera', 'zanidatamab-hrii', '2024-11-06',
+    (40, 'Ziihera', 'zanidatamab-hrii', '2024-11-20',
      'Previously treated, unresectable or metastatic HER2-positive (IHC 3+) biliary tract cancer',
      'Oncology', 'Jazz Pharmaceuticals', 'Big Pharma', 'BLA 761416', '761416', 'Original', 2024, 'Accelerated Approval'),
 
@@ -194,7 +194,7 @@ drugs = [
      'Relapsed or refractory acute leukemia with a KMT2A translocation in adults and patients ≥1 year',
      'Oncology', 'Syndax Pharmaceuticals', 'Biotech', 'NDA 218944', '218944', 'Original', 2024, ''),
 
-    (43, 'Bizengri', 'zenocutuzumab-zbco', '2024-11-21',
+    (43, 'Bizengri', 'zenocutuzumab-zbco', '2024-12-04',
      'NRG1 gene fusion-positive locally advanced or metastatic non-small cell lung cancer or pancreatic adenocarcinoma in adults after prior systemic therapy',
      'Oncology', 'Merus', 'Biotech', 'BLA 761352', '761352', 'Original', 2024, 'Accelerated Approval'),
 
@@ -248,6 +248,19 @@ drugs = [
 today = "2026-07-01"
 
 rows_html = ""
+# 승인일 순으로 정렬하고 번호를 다시 매김
+drugs = [(i,) + d[1:] for i, d in enumerate(sorted(drugs, key=lambda d: d[3]), 1)]
+
+# Drugs@FDA에 등록된 리뷰 주소가 기본 규칙과 다른 품목
+B_TOC = "https://www.accessdata.fda.gov/drugsatfda_docs/nda/"
+FIXED_TOC = {
+    "Ojemda": "2024/217700Orig1s000,%20218033Orig1s000",
+    "Bizengri": "2025/761352Orig1s000",
+    "Iomervu": "2024/216016Orig1s000,216017Orig1s000",
+    "Crenessity": "2025/218808Orig1s000,218820Orig1s000",
+    "Tryngolza": "2025/218614Orig1s000",
+}
+
 for (no, name, ing, date, use, ta, company, co_type, appno_disp, appno_num, submission, toc_year, note) in drugs:
     # Handle CBER products (no standard CDER Drugs@FDA link)
     if name in CBER_PAGES:
@@ -256,7 +269,7 @@ for (no, name, ing, date, use, ta, company, co_type, appno_disp, appno_num, subm
         toc_cell = f'<a href="{toc_url}" target="_blank">CBER Page</a>'
     else:
         daf_url = daf_link(appno_num)
-        toc_url = toc_link(appno_num, toc_year)
+        toc_url = B_TOC + FIXED_TOC[name] + "TOC.html" if name in FIXED_TOC else toc_link(appno_num, toc_year)
         daf_cell = f'<a href="{daf_url}" target="_blank">Drugs@FDA</a>'
         toc_cell = f'<a href="{toc_url}" target="_blank">TOC</a>'
 
