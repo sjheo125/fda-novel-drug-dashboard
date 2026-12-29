@@ -17,12 +17,12 @@ def toc_link(appno_num, year=2021):
 # (no, name, ingredient, date, use, ta, company, co_type, appno_disp, appno_num, submission, toc_year, note)
 
 drugs = [
-    (1, 'Verquvo', 'vericiguat', '2021-01-09',
+    (1, 'Verquvo', 'vericiguat', '2021-01-19',
      'Reduce risk of cardiovascular death and heart failure hospitalization in adults with symptomatic chronic heart failure with ejection fraction <45% following a worsening HF event',
      'Cardiovascular', 'Bayer / Merck', 'Big Pharma', 'NDA 214377', '214377', 'Original', 2021,
      'First-in-class sGC stimulator for heart failure; targets nitric oxide–sGC–cGMP pathway'),
 
-    (2, 'Cabenuva', 'cabotegravir + rilpivirine', '2021-01-22',
+    (2, 'Cabenuva', 'cabotegravir + rilpivirine', '2021-01-21',
      'Complete HIV-1 regimen for virologically stable adults on a stable antiretroviral regimen (monthly long-acting injectable; intramuscular)',
      'Infectious Disease', 'ViiV Healthcare / Janssen', 'Big Pharma', 'NDA 212888', '212888', 'Original', 2021,
      'First complete long-acting injectable HIV-1 regimen; replaces daily oral therapy with once-monthly injections'),
@@ -42,12 +42,12 @@ drugs = [
      'Cardiovascular', 'Regeneron', 'Big Pharma', 'BLA 761181', '761181', 'Original', 2021,
      'First-in-class ANGPTL3 inhibitor; reduces LDL-C by ~47% in HoFH patients regardless of LDLR mutation status'),
 
-    (6, 'Cosela', 'trilaciclib', '2021-02-26',
+    (6, 'Cosela', 'trilaciclib', '2021-02-12',
      'Decrease the incidence of chemotherapy-induced myelosuppression in adults when administered prior to certain chemotherapy regimens for extensive-stage SCLC',
      'Oncology', 'G1 Therapeutics', 'Biotech', 'NDA 214200', '214200', 'Original', 2021,
      'First-in-class myeloprotection agent; CDK4/6 inhibitor given before chemo to transiently arrest hematopoietic stem cells'),
 
-    (7, 'Tepmetko', 'tepotinib', '2021-02-26',
+    (7, 'Tepmetko', 'tepotinib', '2021-02-03',
      'Adults with metastatic NSCLC harboring MET exon 14 skipping alterations',
      'Oncology', 'EMD Serono / Merck KGaA', 'Big Pharma', 'NDA 214096', '214096', 'Original', 2021,
      'Accelerated Approval – first once-daily oral MET inhibitor approved for METex14 NSCLC'),
@@ -62,9 +62,9 @@ drugs = [
      'Oncology', 'Oncopeptides', 'Biotech', 'NDA 214383', '214383', 'Original', 2021,
      'Accelerated Approval – voluntary market withdrawal October 2021 after confirmatory OCEAN trial showed worse OS vs comparator'),
 
-    (10, 'Nulibry', 'fosdenopterin', '2021-03-05',
+    (10, 'Nulibry', 'fosdenopterin', '2021-02-26',
      'Reduce the risk of mortality in patients with molybdenum cofactor deficiency (MoCD) type A',
-     'Rare Disease', 'PTC Therapeutics', 'Biotech', 'NDA 214018', '214018', 'Original', 2021,
+     'Rare Disease', 'Origin Biosciences / BridgeBio', 'Biotech', 'NDA 214018', '214018', 'Original', 2021,
      'First FDA-approved treatment for MoCD type A; cofactor precursor substitution for this fatal infantile neurological disease'),
 
     (11, 'Ponvory', 'ponesimod', '2021-03-18',
@@ -77,14 +77,14 @@ drugs = [
      'Oncology', 'AVEO Pharmaceuticals', 'Biotech', 'NDA 212904', '212904', 'Original', 2021,
      'highly selective VEGFR1/2/3 inhibitor with favorable tolerability profile'),
 
-    (13, 'Azstarys', 'serdexmethylphenidate + dexmethylphenidate', '2021-03-31',
+    (13, 'Azstarys', 'serdexmethylphenidate + dexmethylphenidate', '2021-03-02',
      'Attention-deficit/hyperactivity disorder (ADHD) in patients 6 years and older (once-daily oral extended-release capsule)',
      'Neurology', 'KemPharm / Corium', 'Biotech', 'NDA 212994', '212994', 'Original', 2021,
      'Novel prodrug (SDX) co-formulated with d-MPH; longer duration with delayed peak vs immediate-release MPH'),
 
     (14, 'Zegalogue', 'dasiglucagon', '2021-03-22',
      'Severe hypoglycemia in patients with diabetes mellitus ≥6 years of age (subcutaneous injection; first glucagon analog)',
-     'Endocrinology', 'Zealand Pharma', 'Biotech', 'NDA 214060', '214060', 'Original', 2021,
+     'Endocrinology', 'Zealand Pharma', 'Biotech', 'NDA 214231', '214231', 'Original', 2021,
      'First glucagon analog (non-human) for severe hypoglycemia'),
 
     (15, 'Qelbree', 'viloxazine', '2021-04-02',
@@ -102,7 +102,7 @@ drugs = [
      'Oncology', 'ADC Therapeutics', 'Biotech', 'BLA 761196', '761196', 'Original', 2021,
      'Accelerated Approval – first CD19-targeting antibody-drug conjugate (ADC) using a DNA-crosslinking pyrrolobenzodiazepine (PBD) payload'),
 
-    (18, 'Nextstellis', 'drospirenone + estetrol', '2021-05-07',
+    (18, 'Nextstellis', 'drospirenone + estetrol', '2021-04-15',
      'Prevention of pregnancy in females of reproductive potential (24/4 oral contraceptive regimen)',
      "Women's Health", 'Mayne Pharma / Theramex', 'Biotech', 'NDA 214154', '214154', 'Original', 2021,
      'First oral contraceptive containing estetrol (E4), a native human estrogen synthesized by the fetal liver'),
@@ -117,7 +117,7 @@ drugs = [
      'Oncology', 'Janssen / J&J', 'Big Pharma', 'BLA 761210', '761210', 'Original', 2021,
      'Accelerated Approval – first EGFR-MET bispecific antibody; mechanism enables activity in EGFR exon 20 insertions'),
 
-    (21, 'Pylarify', 'piflufolastat F 18', '2021-05-27',
+    (21, 'Pylarify', 'piflufolastat F 18', '2021-05-26',
      'PET imaging of PSMA-positive lesions in men with prostate cancer — staging of high-risk disease and detection of suspected metastatic or recurrent disease',
      'Radiology', 'Lantheus Holdings', 'Biotech', 'NDA 214793', '214793', 'Original', 2021,
      'First PSMA-targeted PET imaging agent approved in the US; identifies disease at staging and recurrence with high sensitivity'),
@@ -162,7 +162,7 @@ drugs = [
      'Hematology', 'Kadmon Pharmaceuticals', 'Biotech', 'NDA 214783', '214783', 'Original', 2021,
      'First-in-class selective ROCK2 inhibitor; novel immunomodulatory mechanism for cGVHD after multi-line failure'),
 
-    (30, 'Fexinidazole', 'fexinidazole', '2021-07-19',
+    (30, 'Fexinidazole', 'fexinidazole', '2021-07-16',
      'First-stage (hemolymphatic) and second-stage (meningoencephalitic) human African trypanosomiasis (HAT) due to T.b. gambiense in patients ≥6 years weighing ≥20 kg',
      'Infectious Disease', 'Sanofi / DNDi', 'Big Pharma', 'NDA 214429', '214429', 'Original', 2021,
      'First all-oral treatment for both stages of sleeping sickness; nitroimidazole developed through Sanofi–DNDi public-private partnership'),
@@ -279,11 +279,29 @@ n_oncology  = sum(1 for d in drugs if d[5] == "Oncology")
 
 today = "2026-07-02"
 
+# FDA 승인일 순으로 정렬하고 번호를 다시 매김
+drugs = [(i,) + d[1:] for i, d in enumerate(sorted(drugs, key=lambda d: d[3]), 1)]
+
+# Drugs@FDA에 등록된 리뷰 주소가 기본 규칙과 다른 품목
+B_TOC = "https://www.accessdata.fda.gov/drugsatfda_docs/nda/"
+FIXED_TOC = {
+    "Cabenuva": "2021/212887Orig1s000,212888Orig1s000",
+    "Ukoniq": "2021/213176Orig1Orig2s000",
+    "Cosela": "2020/214200Orig1s000",
+    "Zegalogue": "2021/214231Orig1s000",
+    "Lybalvi": "2021/213378Orig1Orig2s000",
+    "Scemblix": "2021/215358Orig1s000,Orig2s000",
+    "Tezspire": "2022/761224Orig1s000",
+}
+
 # ── Build rows ───────────────────────────────────────────────────────────────
 rows_html = ""
 for (no, name, ing, date, use, ta, company, co_type, appno_disp, appno_num, submission, toc_year, note) in drugs:
     daf_url = daf_link(appno_num)
-    if name in CUSTOM_TOC:
+    fixed = next((u for k, u in FIXED_TOC.items() if name.startswith(k)), None)
+    if fixed:
+        toc_url = B_TOC + fixed + "TOC.html"
+    elif name in CUSTOM_TOC:
         toc_url = CUSTOM_TOC[name]
     else:
         toc_url = toc_link(appno_num, toc_year)

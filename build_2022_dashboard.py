@@ -17,7 +17,7 @@ def toc_link(appno_num, year=2022):
 # (no, name, ingredient, date, use, ta, company, co_type, appno_disp, appno_num, submission, toc_year, note)
 
 drugs = [
-    (1,  "Quviviq",   "daridorexant",                   "2022-01-13",
+    (1,  "Quviviq",   "daridorexant",                   "2022-01-07",
      "Treatment of adults with insomnia (dual orexin receptor antagonist; nightly oral tablet)",
      "Neurology", "Idorsia Pharmaceuticals", "Biotech", "NDA 214985", "214985", "Original", 2022, ""),
 
@@ -35,7 +35,7 @@ drugs = [
      "Ophthalmology", "Genentech / Roche", "Big Pharma", "BLA 761235", "761235", "Original", 2022,
      "First bispecific antibody approved for an ophthalmic indication; allows up to every-4-month dosing"),
 
-    (5,  "Enjaymo",   "sutimlimab-jome",                "2022-02-15",
+    (5,  "Enjaymo",   "sutimlimab-jome",                "2022-02-04",
      "Decrease the need for red blood cell transfusion due to hemolysis in adults with cold agglutinin disease (CAD)",
      "Hematology", "Sanofi", "Big Pharma", "BLA 761164", "761164", "Original", 2022,
      "First treatment specifically approved for CAD; classical complement pathway (C1s) inhibitor"),
@@ -65,7 +65,7 @@ drugs = [
      "Oncology", "Novartis", "Big Pharma", "NDA 215833", "215833", "Original", 2022,
      "First FDA-approved PSMA-targeted radioligand therapy (RLT) for prostate cancer"),
 
-    (11, "Vivjoa",    "oteseconazole",                  "2022-04-22",
+    (11, "Vivjoa",    "oteseconazole",                  "2022-04-26",
      "Recurrent vulvovaginal candidiasis (RVVC) in adult females who are not of reproductive potential (oral azole antifungal)",
      "Infectious Disease", "Mycovia Pharmaceuticals", "Biotech", "NDA 215888", "215888", "Original", 2022,
      "First-in-class highly selective CYP51 inhibitor (VCAN); designed to minimize off-target CYP enzyme effects"),
@@ -85,7 +85,7 @@ drugs = [
      "Endocrinology", "Eli Lilly", "Big Pharma", "NDA 215866", "215866", "Original", 2022,
      "First-in-class dual GIP/GLP-1 receptor agonist; highest A1c reduction seen in a Phase 3 T2D program at time of approval"),
 
-    (15, "Vtama",     "tapinarof",                      "2022-05-18",
+    (15, "Vtama",     "tapinarof",                      "2022-05-23",
      "Plaque psoriasis in adults (topical aryl hydrocarbon receptor modulating agent; once-daily cream)",
      "Dermatology", "Dermavant Sciences", "Biotech", "NDA 215272", "215272", "Original", 2022,
      "First-in-class therapeutic aryl hydrocarbon receptor (AhR) agonist for skin disease; non-steroidal topical"),
@@ -159,7 +159,7 @@ drugs = [
      "Oncology", "ImmunoGen", "Biotech", "BLA 761310", "761310", "Original", 2022,
      "Accelerated Approval – First ADC targeting folate receptor alpha (FRα) for ovarian cancer"),
 
-    (30, "Tzield",    "teplizumab-mzwv",                "2022-11-17",
+    (30, "Tzield",    "teplizumab-mzwv",                "2022-11-18",
      "Delay the onset of Stage 3 type 1 diabetes (T1D) in adults and pediatric patients ≥8 years with Stage 2 T1D (anti-CD3 antibody; 14-day IV course)",
      "Endocrinology", "Provention Bio", "Biotech", "BLA 761183", "761183", "Original", 2023,
      "First-ever therapy approved to delay onset of clinical type 1 diabetes; first immunomodulatory treatment for T1D prevention"),
@@ -183,7 +183,7 @@ drugs = [
      "Oncology", "Genentech / Roche", "Big Pharma", "BLA 761263", "761263", "Original", 2023,
      "Accelerated Approval – First fixed-duration (8 cycles) CD20×CD3 bispecific T-cell engager for follicular lymphoma"),
 
-    (35, "Xenoview",  "xenon Xe 129 hyperpolarized",    "2022-12-28",
+    (35, "Xenoview",  "xenon Xe 129 hyperpolarized",    "2022-12-23",
      "Inhalation agent for use with MRI for evaluation of lung ventilation in adults and pediatric patients ≥12 years",
      "Pulmonology", "Polarean Imaging", "Biotech", "NDA 214375", "214375", "Original", 2023,
      "First and only inhaled hyperpolarized MRI contrast agent approved in the US; enables real-time functional lung ventilation imaging"),
@@ -209,11 +209,25 @@ n_oncology  = sum(1 for d in drugs if d[5] == "Oncology")
 
 today = "2026-07-02"
 
+# FDA 승인일 순으로 정렬하고 번호를 다시 매김
+drugs = [(i,) + d[1:] for i, d in enumerate(sorted(drugs, key=lambda d: d[3]), 1)]
+
+# Drugs@FDA에 등록된 리뷰 주소가 기본 규칙과 다른 품목
+B_TOC = "https://www.accessdata.fda.gov/drugsatfda_docs/nda/"
+FIXED_TOC = {
+    "Voquezna": "2022/215152Orig1s000,215153Orig1s000",
+    "Rezlidhia": "2022/215814Orig1s000",
+    "Sunlenca": "2023/215973,215974Orig1s000",
+}
+
 # ── Build rows ───────────────────────────────────────────────────────────────
 rows_html = ""
 for (no, name, ing, date, use, ta, company, co_type, appno_disp, appno_num, submission, toc_year, note) in drugs:
     daf_url = daf_link(appno_num)
-    if name in CUSTOM_TOC:
+    fixed = next((u for k, u in FIXED_TOC.items() if name.startswith(k)), None)
+    if fixed:
+        toc_url = B_TOC + fixed + "TOC.html"
+    elif name in CUSTOM_TOC:
         toc_url = CUSTOM_TOC[name]
     else:
         toc_url = toc_link(appno_num, toc_year)
@@ -226,6 +240,8 @@ for (no, name, ing, date, use, ta, company, co_type, appno_disp, appno_num, subm
         note_parts.append("Accelerated Approval")
     if submission == "Resubmission":
         note_parts.append("Resubmission")
+    if name == "Tzield":
+        note_parts.append("승인일: FDA 목록 11/18, Drugs@FDA 11/17")
     note_cell = " / ".join(note_parts)
 
     co_badge_class = "badge-bigpharma" if co_type == "Big Pharma" else "badge-biotech"

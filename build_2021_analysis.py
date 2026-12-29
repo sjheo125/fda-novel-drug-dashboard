@@ -89,7 +89,7 @@ for name, cnt in sorted(oncology_breakdown, key=lambda x: x[1], reverse=True):
 # Company lists
 companies_big = [
     ("Janssen / J&J", 2),          # Ponvory, Rybrevant
-    ("Merck", 2),                   # Verquvo (co-), Welireg
+    ("Merck", 1),                    # Verquvo (co-), Welireg
     ("Sanofi", 2),                  # Fexinidazole, Nexviazyme
     ("AstraZeneca", 2),             # Saphnelo, Tezspire (co-)
     ("Novartis", 2),                # Scemblix, Leqvio
@@ -116,13 +116,11 @@ companies_bio = [
     ("Mayne Pharma / Theramex", 1),
     ("Apellis Pharmaceuticals", 1),
     ("Lantheus Holdings", 1),
-    ("MyoVant Sciences", 1),
     ("BridgeBio / QED", 1),
     ("Oncopeptides", 1),
-    ("PTC Therapeutics", 1),
+    ("Origin Biosciences / BridgeBio", 1),
     ("Alkermes", 1),
     ("SCYNEXIS", 1),
-    ("Liminal BioSciences", 1),
     ("Jazz Pharmaceuticals", 1),
     ("Albireo Pharma", 1),
     ("Kadmon Pharmaceuticals", 1),
@@ -135,8 +133,7 @@ companies_bio = [
     ("BioMarin Pharmaceutical", 1),
     ("On Target Laboratories", 1),
     ("argenx", 1),
-    ("Ardelyx", 1),
-    ("LEO Pharma", 1),
+    ("LEO Pharma", 1), ("Zealand Pharma", 1),
 ]
 
 big_rows = ""
@@ -151,7 +148,7 @@ for company, cnt in sorted(companies_bio, key=lambda x: x[1], reverse=True):
 insights = [
     ("KRAS G12C: 'Undruggable'의 첫 붕괴", "Lumakras(sotorasib)가 KRAS G12C 돌연변이를 최초로 타겟한 약물로 승인 — 수십 년간 '불가능'으로 여겨진 표적의 역사적 돌파구. 이후 adagrasib(2022), 다수 병용요법으로 이어지는 플랫폼 등장의 시발점."),
     ("Alzheimer 논란: Aduhelm AA 승인", "Biogen의 aducanumab은 FDA 자문위원이 10대 0으로 반대했음에도 AA로 승인. 임상적 유용성(Clinical Benefit) 논란, CMS의 보험 적용 제한, 결국 2024년 자발적 철회. FDA AA 제도의 한계와 개혁 논의를 촉발한 사례."),
-    ("17건 AA — 역대 최고 수준", "전체 52건 중 17건(33%)이 Accelerated Approval. 이 중 Ukoniq, Pepaxto, Truseltiq, Exkivity는 이후 자발적으로 철회됨. AA 제도의 남용 우려와 2022 FDORA 개혁(사전 확증 시험 의무화)으로 이어지는 배경."),
+    ("14건 AA — 전체의 28%", "전체 50건 중 14건(28%)이 Accelerated Approval. 이 중 Ukoniq, Pepaxto, Truseltiq, Exkivity는 이후 자발적으로 철회됨. AA 제도의 남용 우려와 2022 FDORA 개혁(사전 확증 시험 의무화)으로 이어지는 배경."),
     ("Long-acting & RNA 기반 치료법 대거 등장", "Cabenuva(월 1회 HIV 주사), Leqvio(연 2회 siRNA), Rylaze(재조합 에스파라기나제), Skytrofa(주 1회 성장호르몬). RNA 기술과 장기작용 제형이 2021년부터 본격화됨."),
     ("Rare Disease 5건 + 보건 불평등 해소 약물", "Nulibry(MoCD), Bylvay/Livmarli(PFIC·Alagille), Nexviazyme(Pompe), Voxzogo(연골무형성증) — 초희귀질환 5건. Fexinidazole(수면병, Sanofi/DNDi 협업)은 글로벌 보건 불평등 해소형 승인 사례."),
     ("CGRP·S1P·IBAT 등 신규 MOA 정착 원년", "Qulipta(atogepant, CGRP 수용체 길항제 최초 예방용), Ponvory(ponesimod, S1P 모듈레이터), Bylvay·Livmarli(IBAT 억제제), Welireg(HIF-2α 최초 억제제) — 2021년은 이전까지 임상단계였던 다수 신규 MOA가 시장에 정착한 원년."),
@@ -356,14 +353,14 @@ header p {{ font-size: 13px; opacity: 0.82; }}
       </tr>
       <tr>
         <td class="row-head">Accelerated Approval</td>
-        <td>5</td>
-        <td>9</td>
+        <td>7</td>
+        <td>7</td>
         <td class="total-cell">14</td>
       </tr>
       <tr>
         <td class="row-head">Regular Approval</td>
-        <td>15</td>
-        <td>21</td>
+        <td>13</td>
+        <td>23</td>
         <td class="total-cell">36</td>
       </tr>
       <tr>
@@ -438,11 +435,11 @@ header p {{ font-size: 13px; opacity: 0.82; }}
     <h2>주요 제약사 / 바이오텍 현황</h2>
     <div class="section-title">Big Pharma (20건)</div>
     <table class="co-table" style="margin-bottom:18px">
-      <tr><td>Janssen / J&J</td><td style='text-align:center;font-weight:700;color:#16243f'>2</td></tr><tr><td>Merck</td><td style='text-align:center;font-weight:700;color:#16243f'>2</td></tr><tr><td>Sanofi</td><td style='text-align:center;font-weight:700;color:#16243f'>2</td></tr><tr><td>AstraZeneca</td><td style='text-align:center;font-weight:700;color:#16243f'>2</td></tr><tr><td>Novartis</td><td style='text-align:center;font-weight:700;color:#16243f'>2</td></tr><tr><td>Takeda</td><td style='text-align:center;font-weight:700;color:#16243f'>2</td></tr><tr><td>Bayer</td><td style='text-align:center;font-weight:700;color:#16243f'>2</td></tr><tr><td>GlaxoSmithKline</td><td style='text-align:center;font-weight:700;color:#16243f'>1</td></tr><tr><td>Regeneron</td><td style='text-align:center;font-weight:700;color:#16243f'>1</td></tr><tr><td>EMD Serono / Merck KGaA</td><td style='text-align:center;font-weight:700;color:#16243f'>1</td></tr><tr><td>Amgen</td><td style='text-align:center;font-weight:700;color:#16243f'>1</td></tr><tr><td>AbbVie</td><td style='text-align:center;font-weight:700;color:#16243f'>1</td></tr><tr><td>ViiV Healthcare</td><td style='text-align:center;font-weight:700;color:#16243f'>1</td></tr><tr><td>Biogen</td><td style='text-align:center;font-weight:700;color:#16243f'>1</td></tr>
+      <tr><td>Janssen / J&J</td><td style='text-align:center;font-weight:700;color:#16243f'>2</td></tr><tr><td>Merck</td><td style='text-align:center;font-weight:700;color:#16243f'>1</td></tr><tr><td>Sanofi</td><td style='text-align:center;font-weight:700;color:#16243f'>2</td></tr><tr><td>AstraZeneca</td><td style='text-align:center;font-weight:700;color:#16243f'>2</td></tr><tr><td>Novartis</td><td style='text-align:center;font-weight:700;color:#16243f'>2</td></tr><tr><td>Takeda</td><td style='text-align:center;font-weight:700;color:#16243f'>2</td></tr><tr><td>Bayer</td><td style='text-align:center;font-weight:700;color:#16243f'>2</td></tr><tr><td>GlaxoSmithKline</td><td style='text-align:center;font-weight:700;color:#16243f'>1</td></tr><tr><td>Regeneron</td><td style='text-align:center;font-weight:700;color:#16243f'>1</td></tr><tr><td>EMD Serono / Merck KGaA</td><td style='text-align:center;font-weight:700;color:#16243f'>1</td></tr><tr><td>Amgen</td><td style='text-align:center;font-weight:700;color:#16243f'>1</td></tr><tr><td>AbbVie</td><td style='text-align:center;font-weight:700;color:#16243f'>1</td></tr><tr><td>ViiV Healthcare</td><td style='text-align:center;font-weight:700;color:#16243f'>1</td></tr><tr><td>Biogen</td><td style='text-align:center;font-weight:700;color:#16243f'>1</td></tr>
     </table>
-    <div class="section-title">Biotech (32건)</div>
+    <div class="section-title">Biotech (30건)</div>
     <table class="co-table">
-      <tr><td>Sarepta Therapeutics</td><td style='text-align:center;font-weight:700;color:#2657a8'>1</td></tr><tr><td>Aurinia Pharmaceuticals</td><td style='text-align:center;font-weight:700;color:#2657a8'>1</td></tr><tr><td>TG Therapeutics</td><td style='text-align:center;font-weight:700;color:#2657a8'>1</td></tr><tr><td>G1 Therapeutics</td><td style='text-align:center;font-weight:700;color:#2657a8'>1</td></tr><tr><td>AVEO Pharmaceuticals</td><td style='text-align:center;font-weight:700;color:#2657a8'>1</td></tr><tr><td>KemPharm / Corium</td><td style='text-align:center;font-weight:700;color:#2657a8'>1</td></tr><tr><td>Supernus Pharmaceuticals</td><td style='text-align:center;font-weight:700;color:#2657a8'>1</td></tr><tr><td>ADC Therapeutics</td><td style='text-align:center;font-weight:700;color:#2657a8'>1</td></tr><tr><td>Mayne Pharma / Theramex</td><td style='text-align:center;font-weight:700;color:#2657a8'>1</td></tr><tr><td>Apellis Pharmaceuticals</td><td style='text-align:center;font-weight:700;color:#2657a8'>1</td></tr><tr><td>Lantheus Holdings</td><td style='text-align:center;font-weight:700;color:#2657a8'>1</td></tr><tr><td>MyoVant Sciences</td><td style='text-align:center;font-weight:700;color:#2657a8'>1</td></tr><tr><td>BridgeBio / QED</td><td style='text-align:center;font-weight:700;color:#2657a8'>1</td></tr><tr><td>Oncopeptides</td><td style='text-align:center;font-weight:700;color:#2657a8'>1</td></tr><tr><td>PTC Therapeutics</td><td style='text-align:center;font-weight:700;color:#2657a8'>1</td></tr><tr><td>Alkermes</td><td style='text-align:center;font-weight:700;color:#2657a8'>1</td></tr><tr><td>SCYNEXIS</td><td style='text-align:center;font-weight:700;color:#2657a8'>1</td></tr><tr><td>Liminal BioSciences</td><td style='text-align:center;font-weight:700;color:#2657a8'>1</td></tr><tr><td>Jazz Pharmaceuticals</td><td style='text-align:center;font-weight:700;color:#2657a8'>1</td></tr><tr><td>Albireo Pharma</td><td style='text-align:center;font-weight:700;color:#2657a8'>1</td></tr><tr><td>Kadmon Pharmaceuticals</td><td style='text-align:center;font-weight:700;color:#2657a8'>1</td></tr><tr><td>Cara Therapeutics</td><td style='text-align:center;font-weight:700;color:#2657a8'>1</td></tr><tr><td>Ascendis Pharma</td><td style='text-align:center;font-weight:700;color:#2657a8'>1</td></tr><tr><td>Seagen / Genmab</td><td style='text-align:center;font-weight:700;color:#2657a8'>1</td></tr><tr><td>Mirum Pharmaceuticals</td><td style='text-align:center;font-weight:700;color:#2657a8'>1</td></tr><tr><td>ChemoCentryx</td><td style='text-align:center;font-weight:700;color:#2657a8'>1</td></tr><tr><td>PharmaEssentia</td><td style='text-align:center;font-weight:700;color:#2657a8'>1</td></tr><tr><td>BioMarin Pharmaceutical</td><td style='text-align:center;font-weight:700;color:#2657a8'>1</td></tr><tr><td>On Target Laboratories</td><td style='text-align:center;font-weight:700;color:#2657a8'>1</td></tr><tr><td>argenx</td><td style='text-align:center;font-weight:700;color:#2657a8'>1</td></tr><tr><td>Ardelyx</td><td style='text-align:center;font-weight:700;color:#2657a8'>1</td></tr><tr><td>LEO Pharma</td><td style='text-align:center;font-weight:700;color:#2657a8'>1</td></tr>
+      <tr><td>Sarepta Therapeutics</td><td style='text-align:center;font-weight:700;color:#2657a8'>1</td></tr><tr><td>Aurinia Pharmaceuticals</td><td style='text-align:center;font-weight:700;color:#2657a8'>1</td></tr><tr><td>TG Therapeutics</td><td style='text-align:center;font-weight:700;color:#2657a8'>1</td></tr><tr><td>G1 Therapeutics</td><td style='text-align:center;font-weight:700;color:#2657a8'>1</td></tr><tr><td>AVEO Pharmaceuticals</td><td style='text-align:center;font-weight:700;color:#2657a8'>1</td></tr><tr><td>KemPharm / Corium</td><td style='text-align:center;font-weight:700;color:#2657a8'>1</td></tr><tr><td>Supernus Pharmaceuticals</td><td style='text-align:center;font-weight:700;color:#2657a8'>1</td></tr><tr><td>ADC Therapeutics</td><td style='text-align:center;font-weight:700;color:#2657a8'>1</td></tr><tr><td>Mayne Pharma / Theramex</td><td style='text-align:center;font-weight:700;color:#2657a8'>1</td></tr><tr><td>Apellis Pharmaceuticals</td><td style='text-align:center;font-weight:700;color:#2657a8'>1</td></tr><tr><td>Lantheus Holdings</td><td style='text-align:center;font-weight:700;color:#2657a8'>1</td></tr><tr><td>BridgeBio / QED</td><td style='text-align:center;font-weight:700;color:#2657a8'>1</td></tr><tr><td>Oncopeptides</td><td style='text-align:center;font-weight:700;color:#2657a8'>1</td></tr><tr><td>Origin Biosciences / BridgeBio</td><td style='text-align:center;font-weight:700;color:#2657a8'>1</td></tr><tr><td>Alkermes</td><td style='text-align:center;font-weight:700;color:#2657a8'>1</td></tr><tr><td>SCYNEXIS</td><td style='text-align:center;font-weight:700;color:#2657a8'>1</td></tr><tr><td>Jazz Pharmaceuticals</td><td style='text-align:center;font-weight:700;color:#2657a8'>1</td></tr><tr><td>Albireo Pharma</td><td style='text-align:center;font-weight:700;color:#2657a8'>1</td></tr><tr><td>Kadmon Pharmaceuticals</td><td style='text-align:center;font-weight:700;color:#2657a8'>1</td></tr><tr><td>Cara Therapeutics</td><td style='text-align:center;font-weight:700;color:#2657a8'>1</td></tr><tr><td>Ascendis Pharma</td><td style='text-align:center;font-weight:700;color:#2657a8'>1</td></tr><tr><td>Seagen / Genmab</td><td style='text-align:center;font-weight:700;color:#2657a8'>1</td></tr><tr><td>Mirum Pharmaceuticals</td><td style='text-align:center;font-weight:700;color:#2657a8'>1</td></tr><tr><td>ChemoCentryx</td><td style='text-align:center;font-weight:700;color:#2657a8'>1</td></tr><tr><td>PharmaEssentia</td><td style='text-align:center;font-weight:700;color:#2657a8'>1</td></tr><tr><td>BioMarin Pharmaceutical</td><td style='text-align:center;font-weight:700;color:#2657a8'>1</td></tr><tr><td>On Target Laboratories</td><td style='text-align:center;font-weight:700;color:#2657a8'>1</td></tr><tr><td>argenx</td><td style='text-align:center;font-weight:700;color:#2657a8'>1</td></tr><tr><td>LEO Pharma</td><td style='text-align:center;font-weight:700;color:#2657a8'>1</td></tr><tr><td>Zealand Pharma</td><td style='text-align:center;font-weight:700;color:#2657a8'>1</td></tr>
     </table>
   </div>
 </div>
@@ -464,8 +461,8 @@ header p {{ font-size: 13px; opacity: 0.82; }}
       <div class="insight-body">Biogen의 aducanumab은 FDA 자문위원이 10대 0으로 반대했음에도 AA로 승인. 임상적 유용성(Clinical Benefit) 논란, CMS의 보험 적용 제한, 결국 2024년 자발적 철회. FDA AA 제도의 한계와 개혁 논의를 촉발한 사례.</div>
     </div>
     <div class="insight-card">
-      <div class="insight-title">17건 AA — 역대 최고 수준</div>
-      <div class="insight-body">전체 52건 중 17건(33%)이 Accelerated Approval. 이 중 Ukoniq, Pepaxto, Truseltiq, Exkivity는 이후 자발적으로 철회됨. AA 제도의 남용 우려와 2022 FDORA 개혁(사전 확증 시험 의무화)으로 이어지는 배경.</div>
+      <div class="insight-title">14건 AA — 전체의 28%</div>
+      <div class="insight-body">전체 50건 중 14건(28%)이 Accelerated Approval. 이 중 Ukoniq, Pepaxto, Truseltiq, Exkivity는 이후 자발적으로 철회됨. AA 제도의 남용 우려와 2022 FDORA 개혁(사전 확증 시험 의무화)으로 이어지는 배경.</div>
     </div>
     <div class="insight-card">
       <div class="insight-title">Long-acting & RNA 기반 치료법 대거 등장</div>

@@ -45,6 +45,7 @@ FDA "Novel Drug Approvals for {year}" 목록을 연도별(2021~2026)로 수집�
 - [ ] 리뷰(TOC) 미게시 8건 재확인: Lembaz, Infilbray, Welgemda, Ekitna, Velexbru, Khondaya, Glemway, Lohypto
 - [ ] Lohypto 라벨로 가속승인 여부 최종 확인
 - [ ] 2027년 목록용 새 스크립트 작성
+- [x] 2021/2022 수정본 GitHub 반영
 
 ### 작업 방법
 - 2026년 갱신: `update_2026_list.py`의 `ROWS`/`NOTES`/기준일 → `build_2026_analysis.py`의 분류표·insight → 두 스크립트 실행 → `index.html` 건수·기준일 → 커밋·푸시
