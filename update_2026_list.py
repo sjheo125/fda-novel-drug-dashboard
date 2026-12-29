@@ -1,6 +1,7 @@
 # -*- coding: utf-8 -*-
 """
-2026 Novel Drug Approvals 리스트 업데이트 (최종: 2026-10-04, FDA content current as of 09/28/2026, 45건).
+2026 Novel Drug Approvals 리스트 업데이트 (최종: 2026-12-29, FDA content current as of 12/21/2026, 61건).
+- 2026-12-29: 신규 16건(Hovilpri~Lohypto) 추가, 34~45번 리뷰(TOC) 게시분 반영, 가속승인 표시를 FDA 공식 목록·라벨 기준으로 정정(10건)
 - 2026-10-04: 신규 12건(Rasonque~Emcitate) 추가, Pasatru 신청번호(BLA 761508) 확인, 24~33번 리뷰(TOC) 게시분 반영
 [이전 2026-08-22 갱신 내역]
 - 기존 23건(Zycubo~Lumvoa) 그대로 유지, 단 Cypsedo/Ambelvist/Lumvoa의 신청번호 새로 확인되어 보정
@@ -39,12 +40,13 @@ ROWS = [
  "To treat hyperarginemia in adults and pediatric patients two years and older with Arginase 1 Deficiency, in conjunction with dietary protein restriction",
  "Rare Disease / Metabolic", "Immedica Pharma AB",
  "BLA 761211", "Original (Orig1)", "761211Orig1s000",
- "Folder corrected: BLA review documents are filed under the /nda/ path on accessdata.fda.gov, not /bla/"),
+ "Accelerated Approval based on plasma arginine reduction. Folder corrected: BLA review documents are filed under the /nda/ path on accessdata.fda.gov, not /bla/"),
 
 (5, "Yuviwel", "navepegritide", "2026-02-27",
  "To increase linear growth in pediatric patients 2 years and older with achondroplasia with open epiphyses",
  "Rare Disease / Endocrinology", "Ascendis Pharma Growth Disorders A/S",
- "NDA 219164", "Original (Orig1)", "219164Orig1s000", ""),
+ "NDA 219164", "Original (Orig1)", "219164Orig1s000",
+ "Accelerated Approval."),
 
 (6, "Lynavoy", "linerixibat", "2026-03-17",
  "To treat cholestatic pruritus associated with primary biliary cholangitis",
@@ -60,7 +62,7 @@ ROWS = [
  "To treat certain individuals with Hunter syndrome (Mucopolysaccharidosis type II or MPS II)",
  "Rare Disease / Metabolic", "Denali Therapeutics",
  "BLA 761485", "Original (Orig1)", "761485Orig1s000",
- "Folder corrected (BLA docs live under /nda/). Confirmed working TOC link."),
+ "Accelerated Approval based on reduction of CSF heparan sulfate. Folder corrected (BLA docs live under /nda/). Confirmed working TOC link."),
 
 (9, "Lifyorli", "relacorilant", "2026-03-25",
  "To treat platinum-resistant epithelial ovarian, fallopian tube, or primary peritoneal cancer after one to three prior systemic treatment regimens, at least one of which included bevacizumab",
@@ -93,7 +95,8 @@ ROWS = [
 (14, "Beqalzi", "sonrotoclax", "2026-05-13",
  "To treat adults with relapsed or refractory mantle cell lymphoma after at least two lines of systemic therapy, including a Bruton's tyrosine kinase inhibitor",
  "Oncology / Hematology", "BeOne Medicines",
- "NDA 220711", "Original (Orig1)", "220711Orig1s000", ""),
+ "NDA 220711", "Original (Orig1)", "220711Orig1s000",
+ "Accelerated Approval based on response rate and duration of response."),
 
 (15, "Baxfendy", "baxdrostat", "2026-05-15",
  "To treat hypertension in combination with other antihypertensive drugs",
@@ -105,7 +108,7 @@ ROWS = [
  "To treat chronic hepatitis delta virus infection in adults without cirrhosis or with compensated cirrhosis",
  "Infectious Disease / Hepatology", "Gilead Sciences",
  "BLA 761468", "Original (Orig1)", "761468s000",
- "BLA 761468 confirmed by direct user check on Drugs@FDA. The Orig1s000TOC.html form 404'd; using the no-'Orig1' form (same exception pattern as Idvynso)."),
+ "Accelerated Approval. BLA 761468 confirmed by direct user check on Drugs@FDA. The Orig1s000TOC.html form 404'd; using the no-'Orig1' form (same exception pattern as Idvynso)."),
 
 (17, "Decnupaz", "pivekimab sunirine-pvzy", "2026-05-27",
  "To treat adults with blastic plasmacytoid dendritic cell neoplasm",
@@ -215,14 +218,14 @@ ROWS = [
 (34, "Rasonque", "daraxonrasib", "2026-08-26",
  "To treat metastatic pancreatic adenocarcinoma in adults who have received at least one prior systemic therapy or who are not candidates for multiagent systemic therapy",
  "Oncology", "Revolution Medicines",
- "NDA 220910", "Original (Orig1)", None,
- "First approved RAS(ON) multi-selective inhibitor; randomized Phase 3 showed median OS 13.2 vs 6.7 months vs standard of care. Type 1 NME, Priority Review. Label and Approval Letter posted; Review package not yet posted as of 2026-10-04."),
+ "NDA 220910", "Original (Orig1)", "220910Orig1s000",
+ "First approved RAS(ON) multi-selective inhibitor; randomized Phase 3 showed median OS 13.2 vs 6.7 months vs standard of care. Type 1 NME, Priority Review."),
 
 (35, "Lisraya", "brepocitinib", "2026-08-27",
  "To treat dermatomyositis in adults",
  "Rheumatology / Immunology", "Priovant Therapeutics (Roivant)",
- "NDA 220106", "Original (Orig1)", None,
- "TYK2/JAK1 inhibitor (listed on Drugs@FDA as brepocitinib tosylate). Type 1 NME, Priority Review. Review package not yet posted as of 2026-10-04."),
+ "NDA 220106", "Original (Orig1)", "220106Orig1s000",
+ "TYK2/JAK1 inhibitor (listed on Drugs@FDA as brepocitinib tosylate). Type 1 NME, Priority Review."),
 
 (36, "Mimrylo", "rusfertide", "2026-08-28",
  "To treat erythrocytosis in adults with polycythemia vera",
@@ -239,61 +242,160 @@ ROWS = [
 (38, "Etcamah", "camizestrant", "2026-09-04",
  "To treat hormone receptor-positive, HER2-negative, locally advanced or metastatic breast cancer upon detection of ESR1 mutation during aromatase inhibitor and CDK4/6 inhibitor therapy",
  "Oncology", "AstraZeneca",
- "NDA 220359", "Original (Orig1)", None,
- "Oral SERD; indication tied to switching therapy when an ESR1 mutation emerges during first-line AI + CDK4/6 inhibitor treatment. Type 1 NME, Standard Review. Review package not yet posted as of 2026-10-04."),
+ "NDA 220359", "Original (Orig1)", "220359Orig1s000",
+ "Accelerated Approval. Oral SERD; indication tied to switching therapy when an ESR1 mutation emerges during first-line AI + CDK4/6 inhibitor treatment. Type 1 NME, Standard Review."),
 
 (39, "Isembyld", "apitegromab-mstn", "2026-09-11",
  "To treat spinal muscular atrophy in adults and pediatric patients 2 years of age and older who are currently receiving an SMN2-targeted treatment",
  "Rare Disease / Neurology", "Scholar Rock",
- "BLA 761463", "Original (Orig1)", None,
- "First-in-class muscle-targeted anti-myostatin antibody, used as add-on to SMN2-targeted therapy. Orphan. Review package not yet posted as of 2026-10-04."),
+ "BLA 761463", "Original (Orig1)", "761463Orig1s000",
+ "First-in-class muscle-targeted anti-myostatin antibody, used as add-on to SMN2-targeted therapy. Orphan."),
 
 (40, "Pixclara", "floretyrosine F 18", "2026-09-11",
  "To use with positron emission tomography to differentiate recurrent or progressive glioma from treatment-related change in conjunction with other diagnostic evaluations",
  "Diagnostic / Radiology", "Telix Pharmaceuticals",
- "NDA 218592", "Original (Orig1)", None,
- "Amino-acid PET imaging agent (F-18 FET). Type 1 NME, Priority Review. Review package not yet posted as of 2026-10-04."),
+ "NDA 218592", "Original (Orig1)", "218592Orig1s000",
+ "Amino-acid PET imaging agent (F-18 FET). Type 1 NME, Priority Review."),
 
 (41, "Onswik", "insulin efsitora alfa-gobe", "2026-09-23",
  "To improve glycemic control in adults with type 2 diabetes mellitus, as an adjunct to diet and exercise",
  "Endocrinology / Metabolic", "Eli Lilly",
- "BLA 761408", "Original (Orig1)", None,
- "Once-weekly basal insulin. As of 2026-10-04 only the Approval Letter is posted on Drugs@FDA (Label shown as 'not available')."),
+ "BLA 761408", "Original (Orig1)", "761408Orig1s000",
+ "Once-weekly basal insulin."),
 
 (42, "Lyrfigtu", "lirafugratinib", "2026-09-23",
  "To treat adults with previously treated unresectable, locally advanced or metastatic cholangiocarcinoma harboring a fibroblast growth factor receptor 2 gene fusion or other rearrangement",
  "Oncology", "Elevar Therapeutics",
- "NDA 220425", "Original (Orig1)", None,
- "Highly selective FGFR2 inhibitor (listed as lirafugratinib hydrochloride); based on single-arm Phase 2 REFOCUS (ORR 46%). Type 1 NME, Priority Review. Review package not yet posted as of 2026-10-04."),
+ "NDA 220425", "Original (Orig1)", "220425Orig1s000",
+ "Highly selective FGFR2 inhibitor (listed as lirafugratinib hydrochloride); based on single-arm Phase 2 REFOCUS (ORR 46%). Type 1 NME, Priority Review."),
 
 (43, "Juvmo", "tavapadon", "2026-09-25",
  "To treat Parkinson's disease in adults",
  "Neurology", "AbbVie",
- "NDA 220415", "Original (Orig1)", None,
- "D1/D5 dopamine receptor partial agonist. Type 1 NME, Standard Review. As of 2026-10-04 only the Approval Letter is posted."),
+ "NDA 220415", "Original (Orig1)", "220415Orig1s000",
+ "D1/D5 dopamine receptor partial agonist. Type 1 NME, Standard Review."),
 
 (44, "Atebrioz", "zilurgisertib", "2026-09-25",
  "To reduce the volume of total new heterotopic ossification in adults and pediatric patients 12 years and older with fibrodysplasia ossificans progressiva",
  "Rare Disease / Musculoskeletal", "Incyte (Mirum Pharmaceuticals)",
- "NDA 221198", "Original (Orig1)", None,
- "Oral ALK2 inhibitor; the third FOP therapy (after Sohonos 2023 and Pasatru 2026-08-19) and the first for patients as young as 12. Applicant of record on Drugs@FDA is Incyte; commercialized with Mirum. Type 1 NME, Priority Review. As of 2026-10-04 only the Approval Letter is posted."),
+ "NDA 221198", "Original (Orig1)", "221198Orig1s000",
+ "Oral ALK2 inhibitor; the third FOP therapy (after Sohonos 2023 and Pasatru 2026-08-19) and the first for patients as young as 12. Developed by Incyte; applicant on Drugs@FDA is now Mirum. Type 1 NME, Priority Review."),
 
 (45, "Emcitate", "tiratricol", "2026-09-28",
  "To treat peripheral thyrotoxicosis in patients with MCT8 deficiency",
  "Rare Disease / Metabolic", "Egetis Therapeutics (Rare Thyroid Therapeutics)",
- "NDA 220963", "Original (Orig1)", None,
- "Thyroid hormone analog (Triac) for MCT8 deficiency (Allan-Herndon-Dudley syndrome). Applicant on Drugs@FDA is Rare Thyroid Therapeutics International AB (an Egetis company). Label filename omits 'Orig1' (220963s000lbl.pdf). Type 1 NME, Priority Review."),
+ "NDA 220963", "Original (Orig1)", "220963Orig1s000",
+ "Thyroid hormone analog (Triac) for MCT8 deficiency (Allan-Herndon-Dudley syndrome). Applicant on Drugs@FDA is Rare Thyroid Therapeutics International AB (an Egetis company). Type 1 NME, Priority Review."),
+
+# ---- New entries added 2026-12-29 (FDA list content current as of 12/21/2026) ----
+
+(46, "Hovilpri", "pritelivir", "2026-10-09",
+ "To treat adults with weakened immune systems who have mucocutaneous lesions caused by herpes simplex virus infection and have not responded to other therapies",
+ "Infectious Disease", "AiCuris (Asahi Kasei Therapeutics)",
+ "NDA 221154", "Original (Orig1)", "221154Orig1s000",
+ "HSV helicase-primase inhibitor. Phase 3 PRIOH-1: all lesions healed by day 28 in 63% vs 34% with comparators. Type 1 NME, Priority Review."),
+
+(47, "Hibsago", "bepirovirsen", "2026-10-20",
+ "To treat chronic hepatitis B virus infection in certain adults without cirrhosis, in combination with existing antiviral therapy",
+ "Infectious Disease / Hepatology", "GSK",
+ "NDA 221276", "Original (Orig1)", "221276Orig1s000",
+ "First antisense oligonucleotide approved for chronic hepatitis B. Phase 3 B-Well 1/2: 19% stopped all HBV treatment and kept the virus undetectable 24 weeks later vs 0% on placebo. Type 1 NME, Priority Review."),
+
+(48, "Sunharbo", "asundexian", "2026-11-09",
+ "To reduce the risk of stroke in adults following a recent mild-to-moderate non-cardioembolic ischemic stroke or a high-risk transient ischemic attack",
+ "Cardiovascular", "Bayer",
+ "NDA 221291", "Original (Orig1)", "221291Orig1s000",
+ "First Factor XIa inhibitor approved. Phase 3 OCEANIC-STROKE: 26% relative reduction in ischemic stroke vs placebo without an increase in ISTH major bleeding. Type 1 NME, Priority Review."),
+
+(49, "Pimjetmi", "pimicotinib", "2026-11-13",
+ "To treat adults with symptomatic tenosynovial giant cell tumors in whom surgical resection may cause worsening functional limitation or severe morbidity",
+ "Oncology", "EMD Serono (Merck KGaA)",
+ "NDA 220414", "Original (Orig1)", "220414Orig1s000",
+ "Date note: FDA's novel drug list shows 11/13/2026, but Drugs@FDA records the approval action on 11/10/2026. Licensed from Abbisko Therapeutics. Phase 3 MANEUVER: ORR about 56% vs 3.2% with placebo. Type 1 NME, Standard Review."),
+
+(50, "Klygefa", "gefurulimab-gaks", "2026-11-13",
+ "To treat anti-acetylcholine receptor antibody-positive generalized myasthenia gravis",
+ "Neurology", "AstraZeneca (Alexion)",
+ "BLA 761488", "Original (Orig1)", "761488Orig1s000",
+ "Once-weekly self-administered subcutaneous C5 inhibitor (Phase 3 PREVAIL). Applicant on Drugs@FDA is Alexion. Orphan."),
+
+(51, "Wilserdly", "giredestrant", "2026-11-16",
+ "To treat adults with estrogen receptor-positive, human epidermal growth factor receptor 2-negative, estrogen receptor 1-mutated locally advanced or metastatic breast cancer whose disease has recurred during or after endocrine-based adjuvant therapy, or has progressed on at least one endocrine-based regimen in the metastatic setting",
+ "Oncology", "Genentech / Roche",
+ "NDA 220791", "Original (Orig1)", "220791Orig1s000",
+ "Oral SERD, approved with everolimus (Phase 3 evERA). A separate application, NDA 221325, was approved 2026-11-23 for adjuvant treatment of early breast cancer (Phase 3 lidERA); it is not counted as another novel approval. Type 1 NME, Standard Review."),
+
+(52, "Nelkarmi", "neladalkib", "2026-11-17",
+ "To treat locally advanced or metastatic anaplastic lymphoma kinase-positive non-small cell lung cancer after certain previous therapies",
+ "Oncology", "GSK (Nuvalent)",
+ "NDA 220936", "Original (Orig1)", "220936Orig1s000",
+ "Accelerated Approval based on tumor response rate and duration of response (single-arm ALKOVE-1). Applicant on Drugs@FDA is Nuvalent, as with Jideytro. Type 1 NME, Priority Review, Orphan."),
+
+(53, "Lembaz", "adrabetadex", "2026-11-17",
+ "To treat a severe form of Niemann-Pick disease type C",
+ "Rare Disease / Metabolic", "Beren Therapeutics (Mandos)",
+ "NDA 220996", "Original (Orig1)", None,
+ "Intrathecal cyclodextrin; approval based on overall survival vs matched external controls. Boxed warning for permanent hearing loss. Applicant on Drugs@FDA is Mandos. Type 1 NME, Priority Review, Orphan. Review package not yet posted as of 2026-12-29."),
+
+(54, "Infilbray", "venglustat", "2026-11-18",
+ "To treat the neurological symptoms of Type 3 Gaucher disease",
+ "Rare Disease / Metabolic", "Sanofi (Genzyme)",
+ "NDA 221144", "Original (Orig1)", None,
+ "Oral brain-penetrant substrate reduction therapy; first drug approved for the neurological symptoms of Type 3 Gaucher disease (Phase 3 LEAP2MONO). Type 1 NME, Priority Review, Orphan. Review package not yet posted as of 2026-12-29."),
+
+(55, "Livsayis", "cemdisiran", "2026-11-18",
+ "To treat anti-acetylcholine receptor antibody-positive generalized myasthenia gravis",
+ "Neurology", "Regeneron",
+ "NDA 221251", "Original (Orig1)", "221251Orig1s000",
+ "First siRNA approved for generalized myasthenia gravis; C5-directed, dosed four times a year (Phase 3 NIMBLE). Discovered by Alnylam. Type 1 NME, Priority Review, Orphan."),
+
+(56, "Welgemda", "ribitol", "2026-11-23",
+ "To treat limb-girdle muscular dystrophy type 2I/R9",
+ "Rare Disease / Neurology", "BridgeBio (ML Bio Solutions)",
+ "NDA 220905", "Original (Orig1)", None,
+ "First approved treatment for LGMD2I/R9 (interim analysis of Phase 3 FORTIFY). Applicant on Drugs@FDA is ML Bio. Type 1 NME, Priority Review, Orphan. Review package not yet posted as of 2026-12-29."),
+
+(57, "Ekitna", "bezuclastinib", "2026-11-24",
+ "To treat advanced gastrointestinal stromal tumors, in combination with sunitinib, in adults who have received prior treatment with imatinib",
+ "Oncology", "Cogent Biosciences",
+ "NDA 221283", "Original (Orig1)", None,
+ "KIT inhibitor. Phase 3 PEAK: median PFS 16.5 vs 9.2 months with sunitinib alone (HR 0.50). Type 1 NME, Priority Review, Orphan. Review package not yet posted as of 2026-12-29."),
+
+(58, "Velexbru", "tirabrutinib", "2026-12-03",
+ "To treat adults with primary central nervous system lymphoma",
+ "Oncology / Hematology", "Deciphera (Ono Pharmaceutical)",
+ "NDA 219758", "Original (Orig1)", None,
+ "Accelerated Approval based on response rate and durability of response (single-arm Phase 2 PROSPECT). BTK inhibitor; first drug approved specifically for PCNSL. Type 1 NME, Standard Review, Orphan. Review package not yet posted as of 2026-12-29."),
+
+(59, "Khondaya", "ianalumab-bdux", "2026-12-14",
+ "To treat adults with severe Sjögren's disease",
+ "Rheumatology / Immunology", "Novartis",
+ "BLA 761479", "Original (Orig1)", None,
+ "First targeted treatment approved for Sjögren's disease (Phase 3 NEPTUNUS-1/2). Label limited to severe disease. Review package not yet posted as of 2026-12-29."),
+
+(60, "Glemway", "semaglutide and cagrilintide", "2026-12-17",
+ "To use in weight reduction and long-term maintenance in adults with obesity or adults with overweight with at least one weight-related comorbid condition, in conjunction with a reduced-calorie diet and increased physical activity",
+ "Endocrinology / Metabolic", "Novo Nordisk",
+ "NDA 220573", "Original (Orig1)", None,
+ "Known as CagriSema in development; first GLP-1 plus amylin analog combination for weight reduction. REDEFINE 1: mean weight loss 22.7% vs 2.3% with placebo. Type 1 NME, Standard Review. Review package not yet posted as of 2026-12-29."),
+
+(61, "Lohypto", "lorundrostat", "2026-12-18",
+ "To treat hypertension in combination with other antihypertensive drugs in adults who are not adequately controlled on other drugs",
+ "Cardiovascular", "Mineralys Therapeutics",
+ "NDA 221027", "Original (Orig1)", None,
+ "Second aldosterone synthase inhibitor approved, after Baxfendy (May 2026). Type 1 NME, Standard Review. Review package not yet posted as of 2026-12-29."),
 ]
 
 NOTES = [
-    "Content current as of: FDA's Novel Drug Approvals for 2026 page states \"Content current as of: 09/28/2026\". The list's last entry (Emcitate) is approved 2026-09-28; checked on 2026-10-04 (45 approvals).",
+    "Content current as of: FDA's Novel Drug Approvals for 2026 page states \"Content current as of: 12/21/2026\". The list's last entry (Lohypto) is approved 2026-12-18; checked on 2026-12-29 (61 approvals). Approvals in the last days of December may still be added.",
     "Application numbers were resolved via Drugs@FDA (browse-by-letter and overview.process&varApplNo=) and cross-checked against web search / press releases. Rows 20 (Cypsedo), 21 (Ambelvist), and 23 (Lumvoa) were resolved in the 2026-08-22 update; row 33 (Pasatru, BLA 761508) was resolved in the 2026-10-04 update.",
     "Therapeutic Area is inferred from the FDA-approved use on approval date — not an official FDA classification field.",
     "Submission column: \"Original (Orig1)\" means this was the application's first review cycle that led to approval. \"Resubmission (Orig2)\" means an earlier original submission was not approved and the approved application is a later review cycle. Awiqli is the only confirmed Orig2 in this list.",
-    "BLA review documents are filed under the accessdata.fda.gov /nda/ path, not /bla/ — applies to Loargys, Avlayah, Awiqli, Hepcludex, Decnupaz, Trutakna, Lytenava, Pasatru, Isembyld, Onswik.",
+    "BLA review documents are filed under the accessdata.fda.gov /nda/ path, not /bla/ — applies to Loargys, Avlayah, Awiqli, Hepcludex, Decnupaz, Trutakna, Lytenava, Pasatru, Isembyld, Onswik, Klygefa.",
     "TOC filename exceptions: Idvynso (216964s000TOC.html) and Hepcludex (761468s000TOC.html) omit the \"Orig1\" segment used by most other 2026 applications.",
-    "Drugs@FDA column logic: when the Application Number is confirmed, Drugs@FDA links via event=overview.process&varApplNo={number}. As of 2026-10-04 all 45 application numbers are confirmed.",
-    "Review (TOC) lag: FDA review documents (Multi-Discipline/Clinical/Statistical Review etc.) typically post ~30 days after approval, after the Label and Approval Letter (which post within days). As of 2026-10-04 all approvals through 2026-08-19 have a Review package posted; of the 12 approvals since 2026-08-26, only Mimrylo and Zanvastro have one so far — this is expected, not a search failure.",
+    "Drugs@FDA column logic: when the Application Number is confirmed, Drugs@FDA links via event=overview.process&varApplNo={number}. As of 2026-12-29 all 61 application numbers are confirmed.",
+    "Review (TOC) lag: FDA review documents (Multi-Discipline/Clinical/Statistical Review etc.) typically post ~30 days after approval, after the Label and Approval Letter (which post within days). As of 2026-12-29, 53 of 61 approvals have a Review package posted; the eight still pending are Lembaz, Infilbray, Welgemda, Ekitna, Velexbru, Khondaya, Glemway and Lohypto.",
+    "Accelerated Approval (10 of 61: Loargys, Yuviwel, Avlayah, Beqalzi, Hepcludex, Trutakna, Zenbexus, Etcamah, Nelkarmi, Velexbru): from FDA's CDER accelerated approval list (as of 09/30/2026), FDA's cancer accelerated approvals page (12/22/2026) and current labels on DailyMed. Lohypto's label was not on DailyMed when checked on 2026-12-29; no source describes it as an accelerated approval. Versions of this page before 2026-12-29 marked only two of these.",
 ]
 
 
@@ -406,7 +508,7 @@ def build_html():
 </head>
 <body>
 <h1>FDA Novel Drug Approvals 2026 Dashboard</h1>
-<div class="meta">Source: <a href="https://www.fda.gov/drugs/novel-drug-approvals-fda/novel-drug-approvals-2026">FDA Novel Drug Approvals for 2026</a> &middot; Updated 2026-10-04 &middot; List current through 2026-09-28 (Emcitate), per FDA's "Content current as of: 09/28/2026"</div>
+<div class="meta">Source: <a href="https://www.fda.gov/drugs/novel-drug-approvals-fda/novel-drug-approvals-2026">FDA Novel Drug Approvals for 2026</a> &middot; Updated 2026-12-29 &middot; List current through 2026-12-18 (Lohypto), per FDA's "Content current as of: 12/21/2026"</div>
 <table>
 <thead>
 <tr>

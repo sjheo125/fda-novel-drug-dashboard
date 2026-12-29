@@ -11,7 +11,7 @@
 | 2023 | 55 | [대시보드 보기](https://sjheo125.github.io/fda-novel-drug-dashboard/FDA%20Novel%20Drug%20Approvals%202023%20Dashboard.html) | [분석 보기](https://sjheo125.github.io/fda-novel-drug-dashboard/FDA%202023%20Novel%20Drugs%20-%20TA%20and%20Company%20Analysis.html) |
 | 2024 | 54 | [대시보드 보기](https://sjheo125.github.io/fda-novel-drug-dashboard/FDA%20Novel%20Drug%20Approvals%202024%20Dashboard.html) | [분석 보기](https://sjheo125.github.io/fda-novel-drug-dashboard/FDA%202024%20Novel%20Drugs%20-%20TA%20and%20Company%20Analysis.html) |
 | 2025 | 46 | [대시보드 보기](https://sjheo125.github.io/fda-novel-drug-dashboard/FDA%20Novel%20Drug%20Approvals%202025%20Dashboard.html) | [분석 보기](https://sjheo125.github.io/fda-novel-drug-dashboard/FDA%202025%20Novel%20Drugs%20-%20TA%20and%20Company%20Analysis.html) |
-| 2026 | 45 (2026-09-28 기준) | [대시보드 보기](https://sjheo125.github.io/fda-novel-drug-dashboard/FDA%20Novel%20Drug%20Approvals%202026%20Dashboard.html) | [분석 보기](https://sjheo125.github.io/fda-novel-drug-dashboard/FDA%202026%20Novel%20Drugs%20-%20TA%20and%20Company%20Analysis.html) |
+| 2026 | 61 (as of 2026-12-18) | [대시보드 보기](https://sjheo125.github.io/fda-novel-drug-dashboard/FDA%20Novel%20Drug%20Approvals%202026%20Dashboard.html) | [분석 보기](https://sjheo125.github.io/fda-novel-drug-dashboard/FDA%202026%20Novel%20Drugs%20-%20TA%20and%20Company%20Analysis.html) |
 
 ---
 
@@ -36,9 +36,8 @@ FDA "Novel Drug Approvals for {year}" 목록을 연도별(2021~2026)로 수집�
 | 2023 | 55 | build_2023_dashboard.py / build_2023_analysis.py | |
 | 2024 | 54 | build_2024_dashboard.py / build_2024_analysis.py | |
 | 2025 | 46 | build_2025_dashboard.py / build_2025_analysis.py | |
-| **2026** | **45** | **update_2026_list.py** | 2026-10-04 기준, FDA 목록 "Content current as of: 09/28/2026" |
+| **2026** | **61** | **update_2026_list.py / build_2026_analysis.py** | 2026-12-29 기준, FDA 목록 "Content current as of: 12/21/2026" |
 
-폴더에 남아있는 `! 할일_ 22, 21년 확인 후 26년 다시.txt`는 내용이 비어 있는 사용자 메모(2021/2022 재검증 후 2026 재작업 예정이었던 것으로 추정) — 아직 미착수.
 
 ## 세션 로그
 
@@ -68,8 +67,15 @@ FDA "Novel Drug Approvals for {year}" 목록을 연도별(2021~2026)로 수집�
 - GitHub Pages(https://sjheo125.github.io/fda-novel-drug-dashboard/)용 index.html을 폴더에 생성(2026 = 45, as of 2026-09-28) — 업로드는 사용자가 직접
 - 신규 12건의 가속승인 여부는 미확인(승인서한 PDF가 스크립트로 열리지 않음)
 
+### 세션 D (2026-12-29) — 61건으로 갱신 + 가속승인 정정
+- 신규 16건(No.46 Hovilpri ~ No.61 Lohypto, 10/9~12/18) 추가, 모두 Drugs@FDA로 신청번호 확인. 34~45번 리뷰(TOC) 전부 게시 → 링크 반영
+- **가속승인 정정: 기존 2건 표시는 오류, 실제 10건** (Loargys·Yuviwel·Avlayah·Beqalzi·Hepcludex·Trutakna·Zenbexus·Etcamah·Nelkarmi·Velexbru). Lyrfigtu·Jideytro·Decnupaz는 가속승인 아님
+- `build_2026_analysis.py` 신규: 분석 HTML 건수를 ROWS에서 자동 계산(빅파마/암종 분류표와 insight 문구만 수동). Big Pharma 32 : Biotech 29
+- Pimjetmi 승인일은 FDA 목록 11/13, Drugs@FDA 11/10으로 불일치 → 목록 날짜 사용, Note에 표기. Wilserdly 두 번째 신청 NDA 221325(조기 유방암)는 별도 집계 안 함
+
 ## 다음 세션 시 참고
-- 2026년 갱신은 `update_2026_list.py`의 `ROWS` 리스트에 신규 항목을 추가하고 재실행하면 됨 (`python update_2026_list.py`) — xlsx와 Dashboard.html이 함께 갱신됨. `TA and Company Analysis.html`은 수작업 서술형이라 별도로 숫자·insight를 다시 계산해서 반영해야 함(자동화 안 되어 있음)
-- 리뷰(TOC) 미게시 10건(34~45번 중 Mimrylo·Zanvastro 제외) 다음 갱신 때 재확인, 가속승인 여부도 함께 확인
-- 갱신 후 index.html의 2026 건수/기준일도 수정해 GitHub에 함께 업로드
-- 2026-10-04 후속: 모든 build 스크립트 출력 경로를 상대경로로 변경. 2021/2024/2025 스크립트를 공개 HTML(이전 세션에서 Claude가 HTML만 직접 패치했던 것)과 일치시키고 오류 정정 — 이제 스크립트 재실행 결과가 공개본과 동일. 앞으로 수정은 HTML이 아니라 스크립트에 할 것.
+- 2026년 갱신: `update_2026_list.py`의 `ROWS`/`NOTES`/기준일 → `build_2026_analysis.py`의 분류표·insight → 두 스크립트 실행 → `index.html` 건수·기준일 → 커밋·푸시
+- 가속승인 확인처: FDA "CDER Drug and Biologic Accelerated Approvals Based on a Surrogate Endpoint" PDF(fda.gov/media/196973, 분기별 갱신), FDA "Ongoing Cancer Accelerated Approvals" 페이지, DailyMed 라벨의 "accelerated approval" 문구
+- 리뷰(TOC) 미게시 8건(Lembaz, Infilbray, Welgemda, Ekitna, Velexbru, Khondaya, Glemway, Lohypto) 재확인, Lohypto 라벨로 가속승인 여부 최종 확인
+- FDA 2026 목록이 12/21 기준이므로 12월 말 추가 승인 여부를 1월에 재확인. 2027년은 새 스크립트 필요
+- 수정은 HTML이 아니라 스크립트에 할 것 (스크립트 실행 결과 = 공개본)
